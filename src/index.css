@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #33c4ff;
+  --color-brand-purple-900: #9a39e6;
+  --color-brand-purple-500: #bda0ff80;
+  --color-primary: #010203;
+
+  --font-inter: "Inter", sans-serif;
+  --font-arimo: "Arimo", sans-serif;
+
+  --shadow-nav: 0px 4px 0.6rem -1px #12121714;
+  --shadow-button-purple: 0px 4px 1.6rem 0px #da26de38;
+  --shadow-button-blue-inner: 0px 1rem 3rem 0px #497bffb2 inset;
+  --shadow-button-blue-outer: 0px 1rem 4rem 0px #3f4aaf80;
+
+  --text-shadow-text-reveal: 0px 0px 4px 0px #2920ff, 0px 0px 1.6rem 0px #6873e8,
+    0px 0px 3.2rem 0px #8156e4;
+
+  --container-2xl: 144rem;
+}
+
+@layer base {
+  html {
+    font-size: 62.5%; /* 1rem = 10px */
+    @apply scroll-smooth;
+  }
+  body {
+    @apply font-inter bg-primary text-[1.6rem]/[1.4] text-white;
+  }
+
+  .text-preset-1 {
+    @apply text-[5.5rem]/[1.2] font-medium -tracking-[3%];
+  }
+
+  .text-preset-1_1 {
+    @apply text-[5rem]/[1.4] font-semibold tracking-normal;
+  }
+
+  .text-preset-1_2 {
+    @apply text-[5rem]/[1] font-semibold -tracking-[4%];
+  }
+
+  .text-preset-2 {
+    @apply text-[4rem]/[1] font-medium tracking-normal;
+  }
+
+  .text-preset-3_0 {
+    @apply text-[2.5rem]/[1.6] font-medium tracking-normal;
+  }
+
+  .text-preset-3 {
+    @apply text-[2.4rem]/[1] font-normal -tracking-[2%];
+  }
+
+  .text-preset-3_1 {
+    @apply text-[2.2rem]/[1] font-normal tracking-normal;
+  }
+
+  .text-preset-3_2 {
+    @apply text-[2.22rem]/[1.4] font-normal tracking-normal;
+  }
+
+  .text-preset-4_0 {
+    @apply text-[1.95rem]/[1.64] font-normal tracking-normal;
+  }
+
+  .text-preset-4 {
+    @apply text-[1.8rem]/[1.5] font-medium tracking-normal;
+  }
+
+  .text-preset-5 {
+    @apply text-[1.6rem]/[1.5] font-normal tracking-normal;
+  }
+
+  .text-preset-6 {
+    @apply text-[1.4rem]/[1.42] font-medium tracking-normal;
+  }
+
+  .border-gradient-black-blue {
+    @apply p-[1px] bg-[linear-gradient(29.49deg,#101010_2%,#1E7699_138.09%)];
+  }
+
+  .word {
+    @apply text-shadow-[0_0_4px_#2920ff,0_0_1.6rem_#6873e8,0_0_3.2rem_#8156e4];
+  }
+}
+
+.border-gradient-blue {
+  background-image: linear-gradient(
+      180deg,
+      rgba(39, 55, 207, 0.4) 17.19%,
+      rgba(101, 98, 251, 0.77) 100%
+    ),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)),
+    linear-gradient(
+      180deg,
+      rgba(39, 55, 207, 0) -4.69%,
+      rgba(189, 252, 254, 0.3) 100%
+    );
+}
